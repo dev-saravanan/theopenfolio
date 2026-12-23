@@ -2,8 +2,12 @@ THE OPEN FOLIO WEBSITE
 
 What is inside
   index.html    Your landing page
-  designs/      The five designs, one separate HTML file each
+  designs/      The five designs, one HTML file each
+  designs/assets/<name>/   Each design's photos (WebP) and fonts
+  fonts/        The landing page font (Bricolage Grotesque)
   img/          Preview pictures used by the landing page
+
+Everything loads from your own hosting. No outside font or icon servers are used.
 
 How to put it online
   1. Open your hosting file manager and go to public_html.
@@ -17,5 +21,7 @@ Common changes
   Design list       In index.html, search for: const DESIGNS
 
 Using a design for a client
-  Copy its file from designs/. Delete the script marked "Showcase mode", the "All designs" link
+  Copy its file from designs/ together with its folder designs/assets/<name>/, keeping the
+  same layout (the HTML file next to an assets/<name>/ folder). Delete the script marked "Showcase mode", the "All designs" link
   near the end, and the sample note in the footer. Then edit the details in "const SITE".
+  To change a photo, replace the file in assets/<name>/ or point the img src to a new file.
